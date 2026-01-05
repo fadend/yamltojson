@@ -1,0 +1,16 @@
+name: yamltojson
+version: 0.1.0
+
+authors:
+  - David Faden <dfaden@gmail.com>
+
+targets:
+  yamltojson:
+    main: src/yaml_to_json.cr
+
+description: |
+  Converts a .yaml file to JSON
+
+crystal: '>= 1.18.2'
+
+license: MIT
